@@ -39,6 +39,10 @@ cliamp plugins install ./telegram.wasm
 
 The unit tests use local fixtures and no personal account. To update an installation from GitHub, run `cliamp plugins update telegram`.
 
+## Credits
+
+Carlos, [@cartudev](https://github.com/cartudev), built the original MTProto Telegram provider in cliamp before the move to WebAssembly. See [bjarneo/cliamp#651](https://github.com/bjarneo/cliamp/pull/651).
+
 ## License
 
 The source derives from the cliamp provider. See [LICENSE](LICENSE).
