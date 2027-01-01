@@ -2,7 +2,7 @@
   "abi": 1,
   "id": "telegram",
   "name": "Telegram",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Play audio files from your Telegram chats and channels.",
   "permissions": [
     "provider",
